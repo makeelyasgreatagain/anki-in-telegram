@@ -57,7 +57,7 @@ async def cancel(update: Update, context: ContextTypes.DEFAULT_TYPE):
     return ConversationHandler.END
 
 def main():
-    token = "8390598827:AAHQGlobGR898ucjX0zgrR4KE6eXKm9RlT0"
+    token = "your_token"
     app = ApplicationBuilder().token(token).concurrent_updates(True).build()
 
     add_handler = ConversationHandler(
